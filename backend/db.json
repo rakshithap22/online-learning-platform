@@ -1,0 +1,64 @@
+{
+  "register": [
+    {
+      "id": "f029",
+      "username": "Raksha Astkar",
+      "phonenumber": "7204710645",
+      "email": "rakshaastkar@gamil.com",
+      "age": "21",
+      "password": "Raksha@123",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.ddVcRnmnb4amyE9bBggLRAHaE7?pid=Api&h=220&P=0"
+    },
+    {
+      "id": "3cbd",
+      "username": "Rakshitha P",
+      "phonenumber": "884006088",
+      "email": "rakshithap25@gmail.com",
+      "age": "20",
+      "password": "Rakshitha@123",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.ddVcRnmnb4amyE9bBggLRAHaE7?pid=Api&h=220&P=0"
+    },
+    {
+      "id": "141f",
+      "username": "Bhavani T",
+      "phonenumber": "9742308501",
+      "email": "bhavanit123@gmail.com",
+      "age": "20",
+      "password": "Bhavani@123",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.ddVcRnmnb4amyE9bBggLRAHaE7?pid=Api&h=220&P=0"
+    }
+  ],
+  "contact": [
+    {
+      "id": "0cae",
+      "name": "Raksha P",
+      "email": "rakshaastkar1@gmail.com",
+      "phonenumber": "07204710645",
+      "message": "good"
+    }
+  ],
+  "course": [
+    {
+      "id": "8588",
+      "courses": "Java Full Stack",
+      "courseduration": "7 - 8 Months",
+      "trainer": "Abhilash B",
+      "date": "2025-12-25"
+    },
+    {
+      "id": "4d5d",
+      "courses": "Python Full Stack",
+      "courseduration": "5 - 8 Months",
+      "trainer": "Afnan",
+      "date": "2025-12-26"
+    },
+    {
+      "id": "26a1",
+      "courses": "MERN Full Stack",
+      "courseduration": "5 - 8 Months",
+      "trainer": "Prajwal C",
+      "date": "2025-12-30"
+    }
+  ],
+  "trainers": []
+}

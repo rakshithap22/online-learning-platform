@@ -1,0 +1,324 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.navbarcontainer {
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    background-color: #161627;
+    color: white;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    list-style: none;
+    gap: 70px;
+}
+
+.menu ul a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.registerform {
+    height: 90vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    height: 500px;
+    width: 400px;
+    background-color: rgba(175, 179, 175, 0.24);
+    border-radius: 50px;
+    box-shadow: 2px 2px 2px rgb(152, 152, 152);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 270px;
+    border: none;
+    border-radius: 20px;
+}
+
+.loginform {
+    height: 90vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+textarea {
+    width: 300px;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.btn {
+    width: 80px;
+    padding: 7px;
+    border: none;
+    border-radius: 20px;
+    background-color: #161627;
+    color: white;
+}
+
+.button {
+    display: flex;
+    gap: 30px;
+}
+
+.trainer {
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding-bottom:50px ;
+}
+
+.trainer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.trainer-cards {
+    height: 400px;
+    width: 300px;
+    background-color: rgba(175, 179, 175, 0.24);
+    border-radius: 50px;
+    box-shadow: 2px 2px 2px rgb(152, 152, 152);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.addtrainer{
+    padding:30px;
+}
+
+.addtrainer button{
+    width: 120px;
+    padding: 7px;
+    border: none;
+    border-radius: 20px;
+    background-color: #161627;
+    color: white;
+}
+.contactus {
+    height: 90vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 80px;
+    gap: 150px;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #9a9a9a50;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+    gap: 20px;
+}
+
+.sidebar a {
+    color: black;
+    text-decoration: none;
+}
+
+.sidebar button {
+    height: 50px;
+    width: 290px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(106, 106, 106, 0.203);
+}
+
+.coursecontainer {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin: 10px;
+}
+
+.courses{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px;
+}
+
+.courselist{
+    height: 400px;
+    width: 300px;
+    background-color: rgba(175, 179, 175, 0.24);
+    border-radius: 50px;
+    box-shadow: 2px 2px 2px rgb(152, 152, 152);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.coursebutton{
+    display: flex;
+    gap: 20px;
+}
+
+.slider-container {
+  width: 600px;
+  margin: 50px auto;
+}
+
+.slider-container img {
+  width: 100%;
+  height: auto;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: #161627;  
+  font-size: x-large;
+  font-weight:bolder ;
+}
+
+.owner-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.owner-card {
+  width: 100%;
+  background-image:url(https://static.vecteezy.com/system/resources/previews/004/940/875/original/artificial-intelligence-machine-learning-ai-data-deep-learning-for-future-technology-artwork-mining-isometric-neural-network-machine-programming-and-responsive-web-banner-illustration-vector.jpg);
+  background-attachment:scroll;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.owner-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.owner-message {
+  font-size: 16px;
+  color:white;
+  margin-bottom: 30px;
+}
+
+.owner-info {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 15px;
+}
+
+.owner-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.owner-role {
+  font-size: 14px;
+  color: white
+}
+
+.testimonials-section {
+  padding: 70px 20px;
+  background-color: #f3f4f6;
+  text-align: center;
+}
+
+.testimonials-title {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+.testimonials-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  width: 320px;
+  padding: 30px 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+}
+
+.testimonial-message {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.testimonial-rating {
+  font-size: 18px;
+  color: #f59e0b;
+  margin-bottom: 15px;
+}
+
+.testimonial-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.testimonial-role {
+  font-size: 14px;
+  color: #6b7280;
+}
